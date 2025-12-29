@@ -1,0 +1,9 @@
+{
+  "sent_connections": {
+    "https://linkedin.com/in/demo": true,
+    "https://linkedin.com/in/demo2": true
+  },
+  "sent_messages": {
+    "https://linkedin.com/in/demo": true
+  }
+}
